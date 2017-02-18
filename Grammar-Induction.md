@@ -43,7 +43,7 @@ pull,9
 2. Place the all segmented examples into a folder. 
 3. Run `python grammar_induction/annotation_to_sentence.py /path/to/sentences /path/to/annotation_mapping.txt` to produce integer-based sentences
 
-   * This will produce `/path/to/setences/sentences.txt`
+   * This will produce `/path/to/sentences/sentences.txt`
 
 4. Run `grammar_induction/grammar_viz/SentencesToGrammar.sh /path/to/sentences/sentences.txt /path/to/sentences/grammar.txt` to produce the grammar from the sentences
 
