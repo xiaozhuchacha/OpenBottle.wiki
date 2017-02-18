@@ -39,17 +39,24 @@ pull,9
 
 # Procedure
 
-1) Segment the examples
-2) Place the all segmented examples into a folder. 
-3) Run `python grammar_induction/annotation_to_sentence.py /path/to/sentences /path/to/annotation_mapping.txt` to produce integer-based sentences
+1. Segment the examples
+2. Place the all segmented examples into a folder. 
+3. Run `python grammar_induction/annotation_to_sentence.py /path/to/sentences /path/to/annotation_mapping.txt` to produce integer-based sentences
+
    * This will produce `/path/to/setences/sentences.txt`
-4) Run `grammar_induction/grammar_viz/SentencesToGrammar.sh /path/to/sentences/sentences.txt /path/to/sentences/grammar.txt` to produce the grammar from the sentences
+
+4. Run `grammar_induction/grammar_viz/SentencesToGrammar.sh /path/to/sentences/sentences.txt /path/to/sentences/grammar.txt` to produce the grammar from the sentences
+
    * This will produce `/path/to/sentences/grammar.txt`
    * NOTE: all indices in `annotation_mapping.txt` will be decremented by 1 for this step
-5) Copy `/path/to/sentences/grammar.txt` to `grammar_induction/grammar_viz/grammar.txt`
-6) Run `python grammar_induction/grammar_viz/grammar_viz.py' to produce a `.dot` of the grammar
+
+5. Copy `/path/to/sentences/grammar.txt` to `grammar_induction/grammar_viz/grammar.txt`
+6. Run `python grammar_induction/grammar_viz/grammar_viz.py' to produce a `.dot` of the grammar
+
    * This will produce `grammar_induction/grammar_viz/grammar.dot`
    * NOTE: all indices in `annotation_mapping.txt` will be decremented by 1 for this step
-7) Run `dot grammar_induction/grammar_viz/grammar.dot -Tpng > grammar_induction/grammar_viz/grammar.png`
+
+7. Run `dot grammar_induction/grammar_viz/grammar.dot -Tpng > grammar_induction/grammar_viz/grammar.png`
+
    * NOTE: there is no way to guarantee the ordering when the `.png` is produced. The grammar itself contains the correct ordering of AND nodes, but the visualization probably shows otherwise.
    * NOTE: all indices in `annotation_mapping.txt` will be decremented by 1 for this step
