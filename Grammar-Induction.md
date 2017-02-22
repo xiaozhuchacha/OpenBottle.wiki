@@ -65,6 +65,7 @@ pull,9
    * NOTE: all indices in `annotation_mapping.txt` will be decremented by 1 for this step
 
 ### Sampling parse graph
+The code was run with IntellijIdea IDE, using JDK 1.8.
 
 1. Put the generated `grammar.txt` under the directory of `grammar_induction` (jAOG).
 
