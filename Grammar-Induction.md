@@ -63,3 +63,15 @@ pull,9
 
    * NOTE: there is no way to guarantee the ordering when the `.png` is produced. The grammar itself contains the correct ordering of AND nodes, but the visualization probably shows otherwise.
    * NOTE: all indices in `annotation_mapping.txt` will be decremented by 1 for this step
+
+### Sampling parse graph
+
+1. Put the generated `grammar.txt` under the directory of `grammar_induction` (jAOG).
+
+2. Go to `jAOG` under `grammar_induction` directory and edit the source code of class Sampler (Sampler.java).
+
+3. In the java, line 23, `int nSamples` is the times of sampling. Line 24, the parameter of class `Grammar`'s constructor is the `grammar.txt` that we generated before. Line 28, the parameter of `c.saveToFile` is the output file of the code.
+
+4. Go to configuration view, change `Main class` into `aog.sample.Sampler`. Choose working directory as `jAOG`.
+
+5. Build the source code, and run.
