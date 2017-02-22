@@ -41,6 +41,10 @@ pull,9
 
 1. Segment the examples
 2. Place the all segmented examples into a folder. 
+3. Run `pipeline.sh /path/to/setence_dir /path/to/annotation_mapping.txt`
+
+### Manual Method
+
 3. Run `python grammar_induction/annotation_to_sentence.py /path/to/sentences /path/to/annotation_mapping.txt` to produce integer-based sentences
 
    * This will produce `/path/to/sentences/sentences.txt`
