@@ -26,6 +26,6 @@ Please git clone the following repos from Rethink
 - `cd` to your catkin workspace.
 - Run `rosrun baxter_tools tuck_arms.py -u` to untuck the arms.
 - Run `rosrun baxter_interface joint_trajectory_action_server.py` to activate action_lib interface of Baxter.
-- Run `roslaunch huroco_left_arm reftServer.launch` and `roslaunch huroco_right_arm rightServer.launch`.
+- Run `roslaunch huroco_left_arm reftServer.launch` and `roslaunch huroco_right_arm rightServer.launch` to launch motion planning modules for Baxter's arms.
 - Run `roslaunch huroco_grasping grasping.launch` to launch grasping functions.
 - Run `roslaunch action_manager action.launch` to run action manager.
