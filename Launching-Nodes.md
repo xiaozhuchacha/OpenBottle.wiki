@@ -27,3 +27,4 @@ The system is managed through service calls. Specifically, you must tell the `ta
 ```
 rosservice call /task_manager/grammar_action "bottle_type: 'bottle64'"
 ```
+The system will begin planning and executing actions. Stop the `task_manager` to exit.
