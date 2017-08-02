@@ -25,5 +25,5 @@ roslaunch task_manager task_manager.launch
 
 The system is managed through service calls. Specifically, you must tell the `task_manager` which bottle you are opening, so the grasping planner looks for the correct pose from SimTrack:
 ```
-rosservice call /task_manager/grammar_action 
+rosservice call /task_manager/grammar_action "bottle_type: 'bottle64'"
 ```
