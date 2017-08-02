@@ -69,9 +69,9 @@ The code was run with IntellijIdea IDE, using JDK 1.8.
 
 1. Put the generated `grammar.txt` under the directory of `grammar_induction` (jAOG).
 
-2. Go to `jAOG` under `grammar_induction` directory and edit the source code of class Sampler (Sampler.java).
+2. Go to `jAOG` under `grammar_induction` directory and open the source code of class Sampler (Sampler.java).
 
-3. In the java, line 23, `int nSamples` is the times of sampling. Line 24, the parameter of class `Grammar`'s constructor is the `grammar.txt` that we generated before. Line 28, the parameter of `c.saveToFile` is the output file of the code.
+3. In Sampler.java, line 23, `int nSamples` is the times of sampling. Line 24, the parameter of class `Grammar`'s constructor is the `grammar.txt` that we generated before. Line 28, the parameter of `c.saveToFile` is the output file of the code.
 
 4. Go to configuration view, change `Main class` into `aog.sample.Sampler`. Choose working directory as `jAOG`.
 
