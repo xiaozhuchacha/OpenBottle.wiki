@@ -1,16 +1,17 @@
-This code is designed for Rethink Baxter dual arms robot. Before running the ROS packages for robot control, please read the following instructions.
+This code is designed for Rethink Baxter dual arms robot but it should work for robots that are satisfied the following **Prerequisite**. Before running the ROS packages for robot control, please read the following instructions.
 
 ## 1. Prerequisite:
-We utilize MoveIt! interface to implement robot control. Please make sure you know how MoveIt! works.
+We utilize ROS MoveIt! motion planning interface to implement robot control. Please make sure you know how MoveIt! works and your robot is supported by MoveIt!. If your robot is capable for running MoveIt!, you can move on.
 
 ## 2. If you have a rethink baxter robot:
 Please git clone the following repos from Rethink
-- baxter_interface: `https://github.com/RethinkRobotics/baxter_interface.git`
-- baxter_tools: `https://github.com/RethinkRobotics/baxter_tools.git`
-- baxter_common: `https://github.com/RethinkRobotics/baxter_common.git`
+- baxter_interface: `https://github.com/RethinkRobotics/baxter_interface.git`.
+- baxter_tools: `https://github.com/RethinkRobotics/baxter_tools.git`.
+- baxter_common: `https://github.com/RethinkRobotics/baxter_common.git`.
 
 
 ## 3. If you do not have a baxter:
+
 
 ## 4. What are in robot_control folder:
 - `huroco_left/right_arm` are the packages that actually control the robot's arm.
@@ -18,4 +19,13 @@ Please git clone the following repos from Rethink
 - `action_manager` encodes all the possible atomic actions that the robot will execute as we describe in our paper.
 - `baxter_moveit_config` is from Rethink, it maintains MoveIt! configuration of Baxter.
 
-## 5.
+## 5. Before running control packages:
+- ``
+
+## 6. Launch the control packages:
+- `cd` to your catkin workspace.
+- Run `rosrun baxter_tools tuck_arms.py -u` to untuck the arms.
+- Run `rosrun baxter_interface joint_trajectory_action_server.py` to activate action_lib interface of Baxter.
+- Run `roslaunch huroco_left_arm reftServer.launch` and `roslaunch huroco_right_arm rightServer.launch`.
+- Run `roslaunch huroco_grasping grasping.launch` to launch grasping functions.
+- Run `roslaunch action_manager action.launch` to run action manager.
