@@ -11,7 +11,7 @@ Please git clone the following repos from Rethink
 
 
 ## 3. If you do not have a baxter:
-
+Please look for instructions of hooking up MoveIt! with your robot.
 
 ## 4. What are in robot_control folder:
 - `huroco_left/right_arm` are the packages that actually control the robot's arm.
@@ -20,7 +20,7 @@ Please git clone the following repos from Rethink
 - `baxter_moveit_config` is from Rethink, it maintains MoveIt! configuration of Baxter.
 
 ## 5. Before running control packages:
-- ``
+`huroco_grasping` package is using our own camera calibration. You can modify launch file `kinectlink_base.launch` in this package to change the configuration.
 
 ## 6. Launch the control packages:
 - `cd` to your catkin workspace.
