@@ -1,6 +1,8 @@
 # Human Demonstration
 
-We use the tactile glove from [https://github.com/xiaozhuchacha/VCLATactileGlove](https://github.com/xiaozhuchacha/VCLATactileGlove) to collect human demonstrations, and segment the data using the guide in the rosbag Annotations page
+We use the tactile glove from [https://github.com/xiaozhuchacha/VCLATactileGlove](https://github.com/xiaozhuchacha/VCLATactileGlove) to collect human demonstrations, and segment the data using the guide in the rosbag Annotations page.
+
+The data is dumped to a CSV for processing using `transition_srv`
 
 # Robot Execution
 
