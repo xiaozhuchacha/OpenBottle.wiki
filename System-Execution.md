@@ -6,15 +6,23 @@ To run the system, first start your robot platform. Next, launch one of the foll
 ```
 roslaunch sentence_srv sentence_srv_node.launch
 ```
+
+This node provides an entire sentence sampled from the AOG.
+
 * If you are running the haptic feedback transition model (bottom-up only), run the `transition_srv` node:
 ```
 rosrun transition_srv transition_model_srv.launch
 ```
+
+This node provides actions based on the haptic feedback from the robot.
+
 * If you are running the top-down and bottom-up process, run `transition_srv` and `action_earley_srv` nodes:
 ```
 rosrun transition_srv transition_model_srv.launch
 rosrun action_earley_srv action_earley_srv_node.launch
 ```
+
+The `transition_model_srv` node provides actions based on the haptic feedback from the robot. The `action_earley_src_node` node provides a single action sampled from the AOG using the Earley parser.
 
 Next, launch the `task_manager`:
 ```
