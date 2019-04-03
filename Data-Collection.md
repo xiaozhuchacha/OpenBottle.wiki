@@ -11,4 +11,8 @@ The data is dumped to a CSV for processing using `transition_srv`
 rosrun force_torque_writer force_torque_writer
 ```
 
-This data will be used by `transition_srv` to train the bottom-up transiton model.
+This data will be used by `transition_srv` to train the bottom-up transiton model. This file outputs csvs of the following form:
+
+`sec, nsec, x_f, y_f, z_f, x_t, y_t, z_t, gripper_position, status_str`
+
+where `x_f` is a force and `x_t` is a torque.
