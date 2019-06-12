@@ -48,6 +48,8 @@ pull,9
 3. Run `python grammar_induction/annotation_to_sentence.py /path/to/sentences /path/to/annotation_mapping.txt` to produce integer-based sentences
 
    * This will produce `/path/to/sentences/sentences.txt`
+   * You may also use `python grammar_induction/labeled_sentence_to_numeric_sentence.py /path/to/sentences_labeled.txt annotation_mapping.txt /path/to/output`
+      * This assumes `sentences_labeled.txt` is a file where each line is a sentence, and each word in the sentence is separated by a space (thus there is one file that contains the entire corpus with no timestamps).
 
 4. Run `grammar_induction/grammar_viz/SentencesToGrammar.sh /path/to/sentences/sentences.txt /path/to/sentences/grammar.txt` to produce the grammar from the sentences
 
